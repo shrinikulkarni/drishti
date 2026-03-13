@@ -1,0 +1,8 @@
+.env
+node_modules/
+dist/
+chroma_index/
+.model_cache/
+my_documents/
+mnt/
+*.tsbuildinfo
